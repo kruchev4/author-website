@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Which knight of Camelot are you?</title>
+<meta name="claude:search" content="A ten-question personality quiz that tells you which figure of Camelot you are, such as Arthur, Merlin, Morgana or Gawain. The reader taps one answer per question and gets a result with a shareable card. Black and gold, with drawn emblems around a round table. Also known as a which character are you quiz, for the Merlin Saga books.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ten questions, one seat at the Round Table. Find out which knight of Camelot you are, from the world of the Merlin Saga.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which knight of Camelot are you?">
+<meta property="og:description" content="Ten questions. One seat at the table. Find out whose it is.">
+<meta property="og:url" content="https://merlin.vpickplus.us/knight.html">
+<meta property="og:image" content="https://merlin.vpickplus.us/knight-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://merlin.vpickplus.us/knight.html">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#080705;--panel:#15110a;--ink:#f1e8d6;--soft:#b9ab90;--gold:#d8ac5c;--line:#4a3a1d}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "EB Garamond",Georgia,serif;overflow-x:clip;display:flex;flex-direction:column;min-height:100vh}
+h1,h2{font-family:Cinzel,Georgia,serif;color:var(--gold);line-height:1.12;margin:0;text-wrap:balance}
+a{color:var(--gold)}
+button,.btn{font:600 16px/1.2 Cinzel,Georgia,serif;min-height:48px;padding:14px 22px;border:1px solid var(--gold);background:none;color:var(--gold);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.main{background:var(--gold);color:#120d04}
+button:hover,.btn:hover{background:#2a2010}.main:hover{background:#efc97e}
+:focus-visible{outline:3px solid #fff3d6;outline-offset:3px}
+[hidden]{display:none!important}
+main{flex:1;width:100%;max-width:1040px;margin:auto;padding:20px 20px 48px;display:grid;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc9d"/><stop offset=".45" stop-color="#cf9f4c"/><stop offset="1" stop-color="#70491a"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6266"/><stop offset=".3" stop-color="#25282b"/><stop offset="1" stop-color="#0b0c0d"/></linearGradient><radialGradient id="l"><stop offset="0" stop-color="#ffdf94" stop-opacity=".5"/><stop offset="1" stop-color="#ffb84a" stop-opacity="0"/></radialGradient></defs></svg>
+
+<style>
+header{padding:14px 20px;border-bottom:1px solid #2a2212}
+header a{font:700 18px Cinzel,Georgia,serif;text-decoration:none}
+</style>
+<header><a href="https://merlin.vpickplus.us/">The Merlin Saga</a></header>
+
+<main>
+<style>
+#start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+#start h1{font-size:clamp(34px,5.4vw,52px)}
+#start p{margin:18px 0 26px;max-width:32em}
+#friend{color:var(--gold);font-style:italic;font-size:21px;margin:0 0 14px!important}
+#table{width:100%;max-width:460px;margin:auto;display:block}
+@media(max-width:680px){#start{grid-template-columns:minmax(0,1fr);gap:14px;text-align:center}#table{max-width:330px;order:-1}#start p{margin:12px auto 20px}}
+</style>
+<section id="start">
+  <div>
+    <p id="friend" hidden></p>
+    <h1>Which knight of Camelot are you?</h1>
+    <p>There is a seat at the Round Table with your name on it. Ten questions will settle whose company you belong in, though not everyone who sits here is a knight, and not everyone was invited.</p>
+    <button class="main" id="go">Take your seat</button>
+  </div>
+  <svg id="table" viewBox="0 0 500 500" role="img" aria-label="A round table seen from above, with an emblem at each place and one place left dark"></svg>
+</section>
+
+<style>
+#quiz{max-width:680px;width:100%;margin:auto}
+#bar{height:3px;background:#2a2212;margin:10px 0 30px}#bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--soft)}
+.top button{border:0;padding:10px 0;min-height:44px}
+#quiz h2{font-size:clamp(25px,4.6vw,36px);min-height:2.3em;outline:none}
+#opts{display:grid;gap:12px;margin-top:22px}
+#opts button{font:400 20px/1.35 "EB Garamond",Georgia,serif;color:var(--ink);background:var(--panel);border-color:var(--line);justify-content:flex-start;text-align:left;min-height:62px;padding:14px 20px}
+#opts button:hover{border-color:var(--gold)}
+#opts button.on{border-color:var(--gold);background:#2f230f}
+</style>
+<section id="quiz" hidden>
+  <div class="top"><button id="back">Back</button><span id="count"></span></div>
+  <div id="bar"><i></i></div>
+  <h2 id="q" tabindex="-1"></h2>
+  <div id="opts"></div>
+</section>
+
+<style>
+#result{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:center}
+#card{width:100%;max-width:400px;margin:auto;display:block;aspect-ratio:4/5;border:1px solid var(--line);background:#000}
+#result h1{font-size:clamp(34px,5.4vw,50px);outline:none}
+#line{font-size:24px;line-height:1.35;font-style:italic;color:var(--gold);margin:12px 0 0}
+#text{margin:16px 0}#also{color:var(--soft);margin:0 0 22px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+#hint{color:var(--soft);font-size:16px;margin:12px 0 0}
+.book{border-top:1px solid var(--line);margin-top:28px;padding-top:22px}
+.book h2{font-size:23px}.book p{margin:8px 0 16px}
+@media(max-width:680px){#result{grid-template-columns:minmax(0,1fr);gap:24px}#card{max-width:320px}.row>*{flex:1 1 100%}}
+</style>
+<section id="result" hidden>
+  <img id="card" alt="">
+  <div>
+    <h1 id="name" tabindex="-1"></h1>
+    <p id="line"></p>
+    <p id="text"></p>
+    <p id="also"></p>
+    <div class="row"><button class="main" id="share">Share my result</button><a class="btn" id="save" download="which-knight.png" hidden>Save the card</a><button id="again">Take it again</button></div>
+    <p id="hint" role="status">Press and hold the card to save it.</p>
+    <div class="book">
+      <h2>The story starts with a dragon</h2>
+      <p>Camelot is in trouble, and Merlin's answer is a dragon. <em>Merlin and the Dragon Queen</em> is Book One of the Merlin Saga. <strong id="sale" hidden>It's 99 cents on Amazon US through January 2.</strong></p>
+      <div class="row"><a class="btn main" href="https://www.amazon.com/dp/B0HRWTL2NX" target="_blank" rel="noopener">Start with Book One</a><a class="btn" href="https://daimons-newsletter.beehiiv.com/" target="_blank" rel="noopener">Get a free story</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>footer{padding:18px 20px;border-top:1px solid #2a2212;color:var(--soft);font-size:16px;text-align:center}</style>
+<footer>© 2026 Daimon Levau. From the world of <a href="https://merlin.vpickplus.us/">the Merlin Saga</a>.</footer>
+
+<script>
+{
+const URL_ = 'https://merlin.vpickplus.us/knight.html';
+const $ = id => document.getElementById(id);
+
+// ---------- Results. Edit the wording here. ----------
+const WHO = {
+  arthur:{n:'Arthur',l:"You carry everyone's problems and call it leadership.",t:"People bring you their quarrels because you'll listen to both sides and lose sleep over each. You feed the table before you sit down at it. Someone should ask how you are, and you should try telling them the truth."},
+  merlin:{n:'Merlin',l:"You have a plan. You're also late.",t:"You know more than you let on, and you let on that you know quite a lot. Your ideas sound like madness right up until they work. Nobody doubts you'll turn up in the end. They only wish you'd say when."},
+  guinevere:{n:'Guinevere',l:'You knew before anyone told you.',t:"You see who's tired, who's lying and who hasn't eaten. You ask the one question that empties a room of excuses. People mistake your quiet for agreement, usually once."},
+  morgana:{n:'Morgana',l:"You're not holding a grudge. You're keeping accounts.",t:"You were underestimated early and you've been making use of it ever since. You're patient, you're better prepared than anyone in the room, and you remember the exact words. You don't want revenge. You want it to come out even."},
+  lancelot:{n:'Lancelot',l:'Best in the room, hardest on yourself.',t:"You make difficult things look easy and then lie awake over the one part you got wrong. Your loyalty runs deep, and it costs you more than you admit. Praise makes you uncomfortable. Try saying thank you and stopping there."},
+  gawain:{n:'Gawain',l:'Short fuse, big laugh, first through the door.',t:"You've never needed the whole plan, only the direction. You shout, you're over it by supper, and you'd fight anyone who spoke that way to your friends. Every table is better with you at it, and louder."},
+  kay:{n:'Kay',l:'You have it in writing. You have all of it in writing.',t:"You know how many barrels are in the cellar, how many there should be, and who was down there on Tuesday. They tease you about the ledgers. Then something goes missing and they form a line at your door. Camelot runs on its heroes, but it eats because of you."},
+  tristram:{n:'Tristram',l:"You know the way out, and you'll insult them from the far side of the river.",t:"You love a good map, a bad idea, and an enemy with a temper. Rules are useful to you mainly for showing where the interesting places are. You can find anyone and get in anywhere, and you've never once left without a parting remark."},
+  percival:{n:'Percival',l:'You ask the question nobody else dared to.',t:"You were told it isn't polite to pry, and you wondered why. You come to things with an open face and no armor on your curiosity. People tell you more than they meant to, because you actually want to know."},
+  galahad:{n:'Galahad',l:"You're right, and you'd like that noted.",t:"You know what you believe and you behave accordingly, which is rarer than it sounds. You're in bed on time, you keep your word, and you can't understand why others find it so hard. You'll do great things. You'll do greater ones once you've been wrong a few times."},
+  lot:{n:'Lot',l:'You were against this from the start, and you came anyway.',t:"The hall is drafty, the music is too loud, and in your day a siege was a siege. You've complained about every plan that ever worked. You also turned up for all of them, and you noticed who didn't."},
+  ban:{n:'Ban',l:'You smelled trouble and set it a place at the table.',t:"You'd rather have questionable company than none, and questionable company tells better stories. You know a trick when you see one, and you'd like to see how it ends. Your door is open, your cups are full, and your judgment is somewhere under the bench."},
+  unknown:{n:'the Black Knight',c:'The Black Knight',l:'No one remembers inviting you.',t:"There are places for twelve at this table. You watched from the wall, you opened the door that was locked, and when it was over you walked off alone. Few people ever get this answer. The others will ask who you are. You needn't say."}
+};
+
+// ---------- Questions. Each answer scores three people. ----------
+const Q = [
+ ['A stranger at the feast offers you a wager.',
+  ['Accept before hearing the terms','gawain ban tristram'],["Ask what he isn't telling you",'percival morgana guinevere'],['Get it in writing','kay lot arthur'],['Decline, and watch his hands','lancelot galahad merlin']],
+ ["You've been wronged.",
+  ['Everyone will hear about it','gawain lot tristram'],["I do nothing, but I've noted the date",'morgana kay guinevere'],['I wonder if I deserved it','lancelot percival arthur'],['The world turns. So do I.','merlin ban galahad']],
+ ['What do you pack first for a long journey?',
+  ['A map, and a second map to check the first','tristram kay merlin'],['Food for whoever forgot theirs','arthur guinevere gawain'],['Almost nothing','lancelot galahad percival'],['Let the journey come to me','lot ban morgana']],
+ ['An enemy is shouting insults across the river.',
+  ['Shout back better ones','tristram gawain merlin'],['Count his men while he talks','kay guinevere lancelot'],['Invite him over','arthur ban percival'],["Let him shout. He'll tire.",'morgana lot galahad']],
+ ["It's late at the feast. Where are you?",
+  ['In the middle of the noise','gawain ban arthur'],["In bed, as I said I'd be",'lot kay galahad'],['By the wall, watching','morgana guinevere lancelot'],['I wandered off to look at something','merlin tristram percival']],
+ ['A friend tells you a dangerous secret.',
+  ['I keep it, and it costs me','lancelot arthur guinevere'],['I already knew','merlin morgana tristram'],['I tell them to come clean','galahad kay percival'],['I keep it, but they owe me a drink','lot gawain ban']],
+ ['What do people complain about most?',
+  ["I'm never on time",'merlin tristram ban'],['I never let anything go','morgana lot gawain'],['I take too much on myself','lancelot arthur galahad'],['I ask too many questions','percival guinevere kay']],
+ ['You find a locked door in an old castle.',
+  ['Knock','percival arthur ban'],['Find the other way in','tristram guinevere merlin'],['Open it anyway','gawain lancelot morgana'],['Leave it. Someone locked it for a reason.','lot kay galahad']],
+ ['What would you most like to be given?',
+  ['An honest answer','percival guinevere kay'],['A worthy opponent','lancelot tristram morgana'],['An afternoon of quiet','lot merlin galahad'],['A full table','ban gawain arthur']],
+ ['The battle is won. Now what?',
+  ['Count everyone. Twice.','kay arthur guinevere'],['Tell the story, slightly improved','gawain ban merlin'],['Walk off alone for a while','lancelot percival galahad'],['Plan for the next one','morgana lot tristram']]
+];
+// The hidden result: by the wall (Q5), opened the door (Q8), walked off alone (Q10).
+const SECRET = {4:2, 7:2, 9:2};
+
+const score = a => {
+  const pts = {};
+  a.forEach((p,i) => Q[i][p+1][1].split(' ').forEach(k => pts[k] = (pts[k]||0)+1));
+  const pick = skip => {
+    const ks = Object.keys(pts).filter(k => k !== skip), top = Math.max(...ks.map(k => pts[k]));
+    let left = ks.filter(k => pts[k] === top);
+    // Ties: what you'd most like to be given decides, then the later questions.
+    for (const i of [8,9,7,6,5,4,3,2,1,0]) { const f = left.filter(k => Q[i][a[i]+1][1].split(' ').includes(k)); if (f.length) left = f; }
+    return left[0];
+  };
+  const first = pick();
+  if (Object.entries(SECRET).every(([i,p]) => a[i] === p)) return ['unknown', first];
+  return [first, pick(first)];
+};
+
+// ---------- Emblems, 200 x 200 ----------
+const G='fill="url(#g)"', D='fill="#1a1206"', S='fill="#000" opacity=".28"', L='fill="none" stroke="#f9e6b4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"';
+const ART = {
+ arthur:`<path ${G} d="M42 136 28 64l40 32 32-52 32 52 40-32-14 72z"/><path ${S} d="M100 44l32 52 40-32-14 72h-58z"/><rect ${G} x="40" y="142" width="120" height="20" rx="3"/><g fill="#a3201b"><circle cx="70" cy="152" r="5"/><circle cx="100" cy="152" r="6"/><circle cx="130" cy="152" r="5"/></g><g ${G}><circle cx="28" cy="60" r="7"/><circle cx="100" cy="39" r="8"/><circle cx="172" cy="60" r="7"/></g><path ${L} d="M42 136 28 64l40 32 32-52"/>`,
+ merlin:`<path fill="#2b2110" d="M58 40h84c0 34-32 42-32 60s32 26 32 60H58c0-34 32-42 32-60S58 74 58 40z"/><path ${G} d="M72 68h56c-7 14-21 18-26 32v38c10 4 28 10 32 22H66c4-12 22-18 32-22v-38C93 86 79 82 72 68z"/><path ${L} d="M58 40c0 34 32 42 32 60s-32 26-32 60"/><path fill="none" stroke="#8a6227" stroke-width="2.5" d="M142 40c0 34-32 42-32 60s32 26 32 60"/><rect ${G} x="46" y="26" width="108" height="15" rx="4"/><rect ${G} x="46" y="159" width="108" height="15" rx="4"/>`,
+ guinevere:`<path ${G} fill-rule="evenodd" d="M100 22a34 34 0 0 1 9 67v88H91V89a34 34 0 0 1 9-67zm0 16a18 18 0 1 0 0 36 18 18 0 0 0 0-36z"/><path ${G} d="M109 128h28v12h-10v8h10v14h-28z"/><rect ${G} x="82" y="92" width="36" height="9" rx="4"/><path ${S} d="M100 101h9v76h-9z"/><path ${L} d="M69 60a31 31 0 0 1 24-34M94 106v66"/>`,
+ morgana:`<rect ${G} x="95" y="38" width="10" height="126"/><path ${G} d="M62 176c0-10 18-14 38-14s38 4 38 14z"/><path ${G} d="M32 72 168 48l1 8L33 80z"/><circle ${G} cx="100" cy="34" r="9"/><g fill="none" stroke="#b98a3e" stroke-width="2"><path d="M38 77 18 124M38 77l22 47M163 54l-22 48M163 54l21 48"/></g><path ${G} d="M12 124h54c-2 16-14 22-27 22s-25-6-27-22zM135 102h54c-2 16-14 22-27 22s-25-6-27-22z"/><path ${L} d="M12 124h54M135 102h54"/>`,
+ lancelot:`<path fill="#d9d3c4" d="M100 188 90 172V74h20v98z"/><path fill="#7d776a" d="M100 188l10-16V74h-10z"/><path ${G} d="M54 60c14 5 30 5 46 5s32 0 46-5l3 11c-14 7-32 7-49 7s-35 0-49-7z"/><rect ${G} x="93" y="28" width="14" height="38" rx="3"/><path stroke="#4a3010" stroke-width="2.5" d="M93 38l14 5M93 46l14 5M93 54l14 5"/><circle ${G} cx="100" cy="20" r="11"/><path stroke="#fff" stroke-width="1.5" d="M92 80v90"/>`,
+ gawain:`<rect fill="#5a3b17" x="92" y="58" width="16" height="126" rx="4"/><path ${S} d="M100 58h8v126h-8z"/><path ${G} d="M44 34h74v46H44c-6-14-6-32 0-46z"/><path ${G} d="M118 42l50 15-50 15z"/><path ${S} d="M40 60h78v20H44z"/><path ${L} d="M44 34h74M118 42l50 15"/><g ${G}><rect x="88" y="80" width="24" height="9" rx="2"/><rect x="89" y="150" width="22" height="6"/><rect x="88" y="176" width="24" height="12" rx="5"/></g>`,
+ kay:`<path fill="#e4d3a8" d="M36 42h98v126H36z"/><path fill="#b99e66" d="M36 160h98v8H36z"/><path stroke="#6b4f22" stroke-width="3.5" stroke-linecap="round" d="M50 62h54M50 78h64M50 94h44M50 110h58M50 126h34"/><path stroke="#a3201b" stroke-width="3.5" stroke-linecap="round" d="M50 144h22"/><path ${G} d="M176 22c-44 14-66 52-74 96l-8 28 16-22c36-12 62-46 66-102z"/><path ${L} d="M168 34c-28 24-48 56-66 100"/>`,
+ tristram:`<path fill="#dcc48c" d="M22 56l52-18v106l-52 18z"/><path fill="#b7965a" d="M74 38l52 18v106l-52-18z"/><path fill="#e8d5a4" d="M126 56l52-18v106l-52 18z"/><path fill="none" stroke="#5e6f73" stroke-width="7" d="M22 92c26-14 30 10 52 2s30 18 52 22 32-10 52-8"/><path fill="none" stroke="#5a3b17" stroke-width="4" stroke-dasharray="8 7" d="M40 140c12-30 40-12 56-34s30-26 50-26"/><path stroke="#a3201b" stroke-width="6" stroke-linecap="round" d="M146 70l16 14M162 68l-15 18"/><path ${G} d="M52 50l5 13 11 0-9 8 4 13-11-8-11 9 4-14-9-7 11-1z"/>`,
+ percival:`<circle cx="100" cy="112" r="88" fill="url(#l)"/><path fill="none" stroke="#cf9f4c" stroke-width="6" d="M76 52a24 24 0 0 1 48 0"/><path ${G} d="M100 38l42 32H58z"/><rect fill="#3a270c" x="64" y="72" width="72" height="82"/><path fill="#ffcf6b" d="M100 90c14 18 18 26 18 36a18 18 0 0 1-36 0c0-10 4-18 18-36z"/><path fill="#fff6d8" d="M100 112c6 9 8 13 8 18a8 8 0 0 1-16 0c0-5 2-9 8-18z"/><g ${G}><rect x="60" y="70" width="8" height="86"/><rect x="132" y="70" width="8" height="86"/><rect x="52" y="154" width="96" height="16" rx="3"/></g>`,
+ galahad:`<path ${G} d="M100 20c22 12 44 16 66 16 2 66-14 116-66 148C48 152 32 102 34 36c22 0 44-4 66-16z"/><path fill="#f0ead9" d="M100 34c18 9 36 13 54 14 0 54-14 92-54 120-40-28-54-66-54-120 18-1 36-5 54-14z"/><path fill="#a3201b" d="M89 38c8-3 11-4 11-4s3 1 11 4v46h41c-1 8-2 15-4 22h-37v55l-11 7-11-7v-55H52c-2-7-3-14-4-22h41z"/><path ${S} d="M100 34c18 9 36 13 54 14 0 54-14 92-54 120z"/>`,
+ lot:`<path ${G} d="M56 112V40l20 10 24-28 24 28 20-10v72z"/><path fill="#6d1714" d="M70 104V62l30-22 30 22v42z"/><path ${S} d="M100 22l24 28 20-10v72h-44z"/><path ${G} d="M42 112h116v14H42zM44 126h14v56H44zM142 126h14v56h-14z"/><path ${G} d="M36 84h16v30H36zM148 84h16v30h-16z"/><path fill="#3a270c" d="M58 126h84v14H58z"/><path ${L} d="M56 108V40l20 10 24-28"/>`,
+ ban:`<path fill="none" stroke="#a67832" stroke-width="13" d="M132 78h16c22 0 22 58 0 58h-16"/><path ${G} d="M50 56h84l6 116H44z"/><path ${S} d="M96 56h38l6 116H96z"/><path fill="#f3ead2" d="M44 58c-6-16 12-24 20-16 4-14 24-14 30-2 10-10 26-4 26 6 14-2 22 12 12 20-8 6-14 0-20 2s-6 18-14 18-6-16-14-18-30 6-40-10z"/><path fill="#6d4a1c" d="M48 104h88l1 9H47zM45 148h94l1 9H44z"/>`,
+ unknown:`<path fill="url(#s)" d="M100 18c36 0 54 22 56 58l4 74c-16 20-38 32-60 36-22-4-44-16-60-36l4-74c2-36 20-58 56-58z"/><path fill="#000" d="M46 80l48 10v12L45 92zM154 80l-48 10v12l49-10z"/><path fill="none" stroke="#8d979d" stroke-width="2" d="M42 148l4-72c2-34 18-54 50-56M100 20v164M96 110v70"/><g fill="#000"><circle cx="70" cy="122" r="3.5"/><circle cx="70" cy="136" r="3.5"/><circle cx="82" cy="129" r="3.5"/><circle cx="130" cy="122" r="3.5"/><circle cx="130" cy="136" r="3.5"/><circle cx="118" cy="129" r="3.5"/></g>`
+};
+
+// ---------- The table on the first screen: twelve places and one dark one ----------
+{
+  const ks = ['arthur','gawain','kay','guinevere','percival','lot','unknown','morgana','ban','tristram','galahad','merlin','lancelot'];
+  let h = `<circle cx="250" cy="250" r="246" fill="url(#l)"/><circle cx="250" cy="250" r="226" fill="#1b130a" stroke="#6d4d20" stroke-width="3"/><circle cx="250" cy="250" r="140" fill="#0e0a05" stroke="#6d4d20" stroke-width="2"/>`;
+  ks.forEach((k,i) => {
+    const t = i/13*2*Math.PI - Math.PI/2, e = t + Math.PI/13, x = 250+184*Math.cos(t), y = 250+184*Math.sin(t);
+    h += `<path stroke="#3f2d13" stroke-width="2" d="M${250+140*Math.cos(e)} ${250+140*Math.sin(e)}L${250+226*Math.cos(e)} ${250+226*Math.sin(e)}"/>`;
+    h += k === 'unknown' ? `<circle cx="${x}" cy="${y}" r="34" fill="#000"/>` : `<g transform="translate(${x-32} ${y-32}) scale(.32)">${ART[k]}</g>`;
+  });
+  h += `<circle cx="250" cy="250" r="120" fill="url(#l)"/><g transform="translate(160 160) scale(.9)">${ART.lancelot}</g>`;
+  $('table').innerHTML = h;
+}
+
+// ---------- Screens ----------
+let ans = [], at = -1, now = null;
+const show = id => { for (const s of ['start','quiz','result']) $(s).hidden = s !== id; scrollTo(0,0); };
+const ask = i => {
+  at = i; show('quiz');
+  $('q').textContent = Q[i][0];
+  $('count').textContent = `Question ${i+1} of ${Q.length}`;
+  document.querySelector('#bar i').style.width = `${i/Q.length*100}%`;
+  $('opts').innerHTML = '';
+  Q[i].slice(1).forEach(([label],p) => {
+    const b = document.createElement('button');
+    b.textContent = label; if (ans[i] === p) b.className = 'on';
+    b.onclick = () => { if (at !== i) return; ans[i] = p; i+1 < Q.length ? ask(i+1) : finish(); };
+    $('opts').append(b);
+  });
+  $('q').focus({preventScroll:true});
+};
+
+const wrap = (c,text,x,y,w,lh) => {
+  let line = ''; const out = [];
+  for (const word of text.split(' ')) { const t = line ? line+' '+word : word; if (c.measureText(t).width > w && line) { out.push(line); line = word; } else line = t; }
+  out.push(line); out.forEach((l,i) => c.fillText(l,x,y+i*lh));
+};
+const drawCard = async k => {
+  const w = WHO[k], cv = document.createElement('canvas'); cv.width = 1080; cv.height = 1350;
+  const c = cv.getContext('2d');
+  try { await Promise.race([Promise.all(['700 90px Cinzel','600 34px Cinzel','italic 50px "EB Garamond"'].map(f => document.fonts.load(f))), new Promise(r => setTimeout(r,2500))]); } catch {}
+  const img = new Image();
+  img.src = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 200 200"><defs>${$('defs').innerHTML}</defs>${ART[k]}</svg>`);
+  await img.decode().catch(() => {});
+  c.fillStyle = '#050402'; c.fillRect(0,0,1080,1350);
+  const glow = c.createRadialGradient(540,470,20,540,470,520), cold = k === 'unknown';
+  glow.addColorStop(0, cold ? 'rgba(120,150,170,.34)' : 'rgba(255,190,90,.36)'); glow.addColorStop(1,'rgba(0,0,0,0)');
+  c.fillStyle = glow; c.fillRect(0,0,1080,1350);
+  c.strokeStyle = cold ? '#4d565c' : '#8a6528'; c.lineWidth = 3; c.strokeRect(36,36,1008,1278);
+  c.drawImage(img,260,190,560,560);
+  c.textAlign = 'center'; c.fillStyle = cold ? '#c6d0d6' : '#d8ac5c';
+  c.font = '600 34px Cinzel, Georgia, serif'; c.fillText('At the Round Table, I am',540,130);
+  const nm = w.c || w.n; let size = 112; do { c.font = `700 ${size}px Cinzel, Georgia, serif`; size -= 4; } while (c.measureText(nm).width > 920);
+  c.fillText(nm,540,895);
+  c.fillStyle = '#f1e8d6'; c.font = 'italic 50px "EB Garamond", Georgia, serif'; wrap(c,w.l,540,980,860,62);
+  c.fillStyle = cold ? '#c6d0d6' : '#d8ac5c'; c.font = '600 32px Cinzel, Georgia, serif'; c.fillText('Which knight are you?',540,1225);
+  c.fillStyle = '#b9ab90'; c.font = '34px "EB Garamond", Georgia, serif'; c.fillText('merlin.vpickplus.us/knight.html',540,1272);
+  return cv;
+};
+
+const hosted = /vpickplus\.us$/.test(location.hostname);
+// ---------- Counting: totals only, and only on the live site ----------
+const count = (...e) => { if (hosted) try { navigator.sendBeacon('/api/count', e.join(',')); } catch {} };
+const firstTime = () => { try { if (localStorage.getItem('knightquiz')) return false; localStorage.setItem('knightquiz','1'); return true; } catch { return true; } };
+addEventListener('pagehide', () => { if (!$('quiz').hidden) count('quit:' + (at+1)); });
+document.querySelector('.book').addEventListener('click', e => { const a = e.target.closest('a'); if (a) count(a.href.includes('amazon') ? 'book' : 'story'); });
+$('save').addEventListener('click', () => count('save'));
+
+const finish = async () => {
+  const [k, second] = score(ans), w = WHO[k]; now = k; at = Q.length;
+  count('finish', 'is:' + k, ...(firstTime() ? ['people'] : []));
+  show('result');
+  $('name').textContent = `You are ${w.n}`;
+  $('line').textContent = w.l; $('text').textContent = w.t;
+  $('also').textContent = k === 'unknown' ? "Take it again and you may never see this one twice." : `There's a fair bit of ${WHO[second].n} in you, too.`;
+  $('hint').textContent = 'Press and hold the card to save it.';
+  $('card').removeAttribute('src'); $('card').alt = `Result card: ${w.c || w.n}. ${w.l}`;
+  $('name').focus({preventScroll:true});
+  const cv = await drawCard(k); if (now !== k) return;
+  $('card').src = cv.toDataURL('image/png');
+  if (hosted) { $('save').href = $('card').src; $('save').hidden = false; }
+};
+
+$('go').onclick = () => { count('start'); ans = []; ask(0); };
+$('again').onclick = () => { count('start'); ans = []; now = null; ask(0); };
+$('back').onclick = () => at > 0 ? ask(at-1) : show('start');
+$('share').onclick = async () => {
+  count('share');
+  const w = WHO[now], url = `${URL_}#${now}`, text = `I'm ${w.n}. ${w.l} Which knight of Camelot are you?`;
+  if (hosted && navigator.share) { try { await navigator.share({title:document.title,text,url}); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(`${text} ${url}`); $('hint').textContent = 'Copied. Paste it anywhere.'; }
+  catch { $('hint').textContent = `${text} ${url}`; }
+};
+
+// A shared link ends in the friend's result, such as #gawain
+const f = location.hash.slice(1);
+if (Object.hasOwn(WHO,f)) { $('friend').textContent = f === 'unknown' ? "Your friend got an answer we don't discuss. And you?" : `Your friend is ${WHO[f].n}. And you?`; $('friend').hidden = false; count('friend'); }
+
+// The sale line shows only while the sale runs
+const d = new Date(); $('sale').hidden = !(d >= new Date(2026,11,29) && d < new Date(2027,0,3));
+
+const boot = s => { if (s?.ans?.length) { ans = s.ans; ans.length >= Q.length && s.at >= Q.length ? finish() : s.at >= 0 && ask(s.at); } };
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => ({ans,at}));
+if (hot?.ready) hot.ready(boot);
+}
+</script>
+</body>
+</html>
